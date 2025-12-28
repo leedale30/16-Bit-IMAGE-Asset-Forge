@@ -1,0 +1,5 @@
+{
+  "name": "16-Bit Asset Forge",
+  "description": "An app that generates high-quality 16-bit style pixel art images for any list of objects, items, or characters using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
